@@ -1,0 +1,6 @@
+@Checkpoint4_97760_98160_HostAddress = http://localhost:5051
+
+GET {{Checkpoint4_97760_98160_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
